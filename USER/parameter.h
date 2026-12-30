@@ -312,9 +312,9 @@
 
 
 
-#define Tool_Dir_CW_Value                                       (0)/*顺时针方向赋值*/
-#define Tool_Dir_CCW_Value                                      (1)/*逆时针方向赋值*/
-#define Tool_Dir_Init                                           (0)/*逆时针方向赋值*/
+#define Tool_Dir_CW_Value                                       (1)/*顺时针方向赋值*/
+#define Tool_Dir_CCW_Value                                      (0)/*逆时针方向赋值*/
+#define Tool_Dir_Init                                           (1)/*逆时针方向赋值*/
 
 
 

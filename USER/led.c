@@ -347,7 +347,7 @@ void UO_Led_Handler(void)
 uint8_t LedError_Control(void)
 {	
 	uint8_t ret = 0;
-	uint8_t i;
+//	uint8_t i;
 	if((machine_error_hold.userErr_hold.word==0) &&( machine_error_hold.MC_error_hold.word == 0))
 	{
 		//LED_ERROR_OFF;
